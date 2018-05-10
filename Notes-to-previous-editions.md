@@ -1,4 +1,6 @@
-Visits to the U.S. by Foreign Heads of State and Government was published online. See the old HO website, https://2001-2009.state.gov/r/pa/ho/c1792.htm, archived January 20, 2009.
+The current version is online at https://history.state.gov/departmenthistory/visits.
+
+**Visits to the U.S. by Foreign Heads of State and Government** was previously published on the old HO website, https://2001-2009.state.gov/r/pa/ho/c1792.htm, archived January 20, 2009.
 
 ## Visits to the U.S. by Foreign Heads of State and Government (old HO website)
 
